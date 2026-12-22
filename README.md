@@ -197,6 +197,7 @@ src/blockade_forecast/
   thresholds.py             thresholds from resolved outcomes only
   metrics.py                AUC, Brier, AP, F1, Diebold-Mariano
   pipeline.py, cli.py       end-to-end run
+notebooks/                  demo only: plots from results/ (pip install -e ".[notebooks]")
 scripts/                    export the preprint's results, comparison, diagnostic
 tests/                      look-ahead, metrics, data and feature tests
 results/                    predictions and metric tables from the default config
