@@ -55,12 +55,17 @@ def f1_at(y_true, p, threshold: float) -> dict[str, float]:
 
 
 def best_f1_threshold(y_true, p, grid: np.ndarray) -> float:
-    """F1-optimal threshold on the given (already resolved) predictions."""
-    y = np.asarray(y_true, int)
+    """F1-optimal threshold on the given (already resolved) predictions.
+
+    Vectorised over the grid; ties go to the lowest threshold.
+    """
+    y = np.asarray(y_true, int).astype(bool)
     p = np.asarray(p, float)
-    best_t, best_f = float(grid[0]), -1.0
-    for t in grid:
-        f = f1_score(y, (p >= t).astype(int), zero_division=0)
-        if f > best_f:
-            best_t, best_f = float(t), f
-    return best_t
+    grid = np.asarray(grid, float)
+    pred = p[None, :] >= grid[:, None]
+    tp = (pred & y).sum(1)
+    fp = (pred & ~y).sum(1)
+    fn = (~pred & y).sum(1)
+    denom = 2 * tp + fp + fn
+    f1 = np.where(denom > 0, 2 * tp / np.maximum(denom, 1), 0.0)
+    return float(grid[int(np.argmax(f1))])
