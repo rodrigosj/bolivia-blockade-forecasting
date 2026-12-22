@@ -1,0 +1,64 @@
+model,h,protocol,auc,brier
+C1,1,"paper: daily, in-sample",0.6354,0.2446
+C1,1,"weekly, in-sample",0.6688,0.232
+C1,1,"weekly, out-of-sample (corrected)",0.6684,0.223
+C1,2,"paper: daily, in-sample",0.6277,0.2478
+C1,2,"weekly, in-sample",0.6661,0.2334
+C1,2,"weekly, out-of-sample (corrected)",0.6634,0.2242
+C1,3,"paper: daily, in-sample",0.6225,0.25
+C1,3,"weekly, in-sample",0.6641,0.2344
+C1,3,"weekly, out-of-sample (corrected)",0.6603,0.2248
+C1,4,"paper: daily, in-sample",0.6184,0.2518
+C1,4,"weekly, in-sample",0.6619,0.2356
+C1,4,"weekly, out-of-sample (corrected)",0.6582,0.2253
+C1,5,"paper: daily, in-sample",0.6134,0.254
+C1,5,"weekly, in-sample",0.6577,0.2373
+C1,5,"weekly, out-of-sample (corrected)",0.6562,0.2259
+C1,6,"paper: daily, in-sample",0.6116,0.2547
+C1,6,"weekly, in-sample",0.656,0.238
+C1,6,"weekly, out-of-sample (corrected)",0.653,0.2266
+C1,7,"paper: daily, in-sample",0.6095,0.2556
+C1,7,"weekly, in-sample",0.6548,0.2385
+C1,7,"weekly, out-of-sample (corrected)",0.6513,0.227
+C6,1,"paper: daily, in-sample",0.6915,0.2167
+C6,1,"weekly, in-sample",0.6951,0.2157
+C6,1,"weekly, out-of-sample (corrected)",0.6974,0.2199
+C6,2,"paper: daily, in-sample",0.6512,0.2238
+C6,2,"weekly, in-sample",0.6822,0.2182
+C6,2,"weekly, out-of-sample (corrected)",0.6703,0.226
+C6,3,"paper: daily, in-sample",0.6201,0.2313
+C6,3,"weekly, in-sample",0.6569,0.2254
+C6,3,"weekly, out-of-sample (corrected)",0.6451,0.2313
+C6,4,"paper: daily, in-sample",0.6083,0.2336
+C6,4,"weekly, in-sample",0.6364,0.2291
+C6,4,"weekly, out-of-sample (corrected)",0.6548,0.2287
+C6,5,"paper: daily, in-sample",0.6159,0.2335
+C6,5,"weekly, in-sample",0.6425,0.2279
+C6,5,"weekly, out-of-sample (corrected)",0.6374,0.2304
+C6,6,"paper: daily, in-sample",0.6067,0.2345
+C6,6,"weekly, in-sample",0.6341,0.2296
+C6,6,"weekly, out-of-sample (corrected)",0.6401,0.2316
+C6,7,"paper: daily, in-sample",0.5813,0.2378
+C6,7,"weekly, in-sample",0.6126,0.2339
+C6,7,"weekly, out-of-sample (corrected)",0.6109,0.2379
+C7,1,"paper: daily, in-sample",0.688,0.2161
+C7,1,"weekly, in-sample",0.6984,0.2142
+C7,1,"weekly, out-of-sample (corrected)",0.7028,0.2188
+C7,2,"paper: daily, in-sample",0.6513,0.2245
+C7,2,"weekly, in-sample",0.6836,0.2186
+C7,2,"weekly, out-of-sample (corrected)",0.6664,0.2275
+C7,3,"paper: daily, in-sample",0.6271,0.2311
+C7,3,"weekly, in-sample",0.65,0.2263
+C7,3,"weekly, out-of-sample (corrected)",0.6496,0.2308
+C7,4,"paper: daily, in-sample",0.614,0.2339
+C7,4,"weekly, in-sample",0.629,0.2306
+C7,4,"weekly, out-of-sample (corrected)",0.6426,0.2301
+C7,5,"paper: daily, in-sample",0.6159,0.2342
+C7,5,"weekly, in-sample",0.6403,0.2286
+C7,5,"weekly, out-of-sample (corrected)",0.6411,0.2301
+C7,6,"paper: daily, in-sample",0.6029,0.2356
+C7,6,"weekly, in-sample",0.6217,0.2318
+C7,6,"weekly, out-of-sample (corrected)",0.6415,0.2312
+C7,7,"paper: daily, in-sample",0.5914,0.2378
+C7,7,"weekly, in-sample",0.6166,0.233
+C7,7,"weekly, out-of-sample (corrected)",0.5995,0.2389
