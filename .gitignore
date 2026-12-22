@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.pkl
+*.npy
+credenciales*.json
+*.json.key
+.ipynb_checkpoints/

@@ -1,0 +1,66 @@
+# Default experiment configuration.
+# Every number that changes results lives here, not in the code.
+
+data:
+  path: data/processed/daily_features.csv.gz
+  target: hubo_bloqueo          # 1 if a social-conflict blockade was active on a critical route that day
+
+horizons: [1, 2, 3, 4, 5, 6, 7]
+
+prophet:
+  first_fit_after_days: 365     # Prophet needs one year of history before its first fit
+  refit_every_days: 7           # rolling-origin refit frequency for the out-of-sample Prophet feature
+  weekly_seasonality: true
+  yearly_seasonality: true
+
+walkforward:
+  refit_every_days: 7           # ML models are refit weekly and used for the next 7 origins
+  min_train_rows: 365           # minimum training rows (with an out-of-sample Prophet value) before the first fit
+  eval_start: "2022-08-15"      # first origin scored; everything before is burn-in or tuning
+  n_jobs: 4
+
+tuning:
+  # Hyperparameters of the benchmarks are chosen ONLY on data before eval_start.
+  end: "2022-08-14"
+  valid_fraction: 0.3
+  horizons: [1, 4]
+
+threshold:
+  # Decision threshold at origin t is the F1-optimal cut on predictions already resolved before t.
+  min_resolved: 180
+  grid_start: 0.05
+  grid_stop: 0.95
+  grid_step: 0.01
+
+xgb:                            # fixed parameters of the C2-C7 configurations, as in the paper (not tuned here)
+  n_estimators: 50
+  max_depth: 3
+  learning_rate: 0.1
+  colsample_bytree: 0.3
+  subsample: 0.8
+  min_child_weight: 5
+  max_delta_step: 1
+  eval_metric: logloss
+  random_state: 42
+  n_jobs: 1
+
+grids:
+  logreg_C: [0.001, 0.01, 0.1, 1.0]
+  lightgbm:
+    - {n_estimators: 50, max_depth: 3, learning_rate: 0.1}
+    - {n_estimators: 100, max_depth: 3, learning_rate: 0.05}
+    - {n_estimators: 50, max_depth: 4, learning_rate: 0.1}
+    - {n_estimators: 100, max_depth: 5, learning_rate: 0.05}
+  lag_xgb:
+    - {n_estimators: 50, max_depth: 3, learning_rate: 0.1}
+    - {n_estimators: 100, max_depth: 4, learning_rate: 0.05}
+    - {n_estimators: 50, max_depth: 5, learning_rate: 0.1}
+
+lags: [1, 2, 3, 7]
+
+sarima:
+  enabled: true
+  order: [1, 1, 1]
+  seasonal_order: [1, 1, 1, 7]
+
+output_dir: results
