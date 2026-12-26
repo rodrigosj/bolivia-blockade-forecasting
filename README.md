@@ -39,9 +39,11 @@ text) is published separately under CC BY 4.0:
 The target comes from Bolivia's road administration (Administradora Boliviana de Carreteras, ABC)
 through Mauricio Foronda's archive
 [mauforonda/transitabilidad-bolivia](https://github.com/mauforonda/transitabilidad-bolivia), which
-polls the ABC's road status system and keeps events after the ABC stops showing them. This
-repository includes only the derived daily 0/1 series; the archive's raw records are not
-republished here. The ABC does not endorse and is not affiliated with this work.
+polls the ABC's road status system and keeps events after the ABC stops showing them. The archive
+is released under CC BY 4.0 (data) and MIT (code), with quarterly versions on Zenodo
+([DOI 10.5281/zenodo.25572829](https://doi.org/10.5281/zenodo.25572829)). This repository
+includes only the derived daily 0/1 series (social-conflict events on the critical routes,
+aggregated by day); the archive's raw records are not republished here. The ABC does not endorse and is not affiliated with this work.
 
 ## Method
 
@@ -239,6 +241,14 @@ results/                    predictions and metric tables from the default confi
   publisher = {Zenodo},
   doi    = {10.5281/zenodo.25613562}
 }
+
+@dataset{foronda2026transitabilidad,
+  title  = {Transitabilidad en carreteras de Bolivia},
+  author = {Foronda, Mauricio},
+  year   = {2026},
+  publisher = {Zenodo},
+  doi    = {10.5281/zenodo.25572829}
+}
 ```
 
 ## Acknowledgements
@@ -261,7 +271,7 @@ Pronóstico probabilístico, a 1-7 días, de bloqueos por conflicto social en la
 Bolivia, con estacionalidad (Prophet) y señales diarias de titulares de prensa. Es la versión
 ordenada y revalidada del código del preprint arXiv:2607.21785. El índice de noticias está
 publicado en Zenodo (DOI 10.5281/zenodo.25613562) y Hugging Face. La variable objetivo se construye
-con el archivo de eventos de la ABC de Mauricio Foronda (mauforonda/transitabilidad-bolivia); aquí
+con el archivo de eventos de la ABC de Mauricio Foronda (mauforonda/transitabilidad-bolivia, CC BY 4.0, DOI 10.5281/zenodo.25572829); aquí
 solo va la serie diaria derivada, no los registros crudos.
 
 Se corrigieron tres fugas de información de los scripts originales: (1) la variable de Prophet se

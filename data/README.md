@@ -20,8 +20,9 @@ row `t` only contains information published before day `t`.
 
 - **Target:** road transitability events of Bolivia's road administration (ABC), as archived by
   Mauricio Foronda in [mauforonda/transitabilidad-bolivia](https://github.com/mauforonda/transitabilidad-bolivia),
-  filtered to events labelled as social conflicts on the critical routes above. Only the derived
-  daily 0/1 series is distributed here, not the archive's raw records. The ABC does not endorse
+  filtered to events labelled as social conflicts on the critical routes above. The archive is
+  CC BY 4.0, with quarterly versions on Zenodo ([DOI 10.5281/zenodo.25572829](https://doi.org/10.5281/zenodo.25572829)).
+  Only the derived daily 0/1 series is distributed here, not the archive's raw records. The ABC does not endorse
   and is not affiliated with this work.
 - **Features:** about 915,000 headlines from a Bolivian news site, 2008 onward. Only daily
   aggregates are distributed here: no headline text, no URLs, no personal data. A daily mean of
