@@ -10,6 +10,10 @@ Roadblocks in Bolivia* (Vargas Sainz & Berón Curti, 2026,
 [arXiv:2607.21785](https://arxiv.org/abs/2607.21785)). Re-running the evaluation without
 look-ahead changes some of the preprint's conclusions; see [Results](#results).
 
+**Main result, in one line:** the press-embedding hybrid (C6) is competitive with a correctly
+aligned Prophet baseline and beats a naive 7-day rule at every horizon (Brier score,
+Diebold-Mariano p < 0.05), but it does not beat Prophet.
+
 > **Resumen en español** al final.
 
 ## Problem
@@ -25,6 +29,12 @@ one today, there is very likely one tomorrow.
 Only daily aggregates are distributed: counts, zero-shot scores, the mean of the day's headline
 embeddings and the target. No headline text, URLs or personal data. Every feature in row `t` was
 published on day `t-1`. See the [data card](data/README.md).
+
+The headline-level index behind this table (944,603 news items from 2008 to 2026, with links,
+dates, zero-shot scores, sentiment, topics and 384-dimension headline embeddings, but no headline
+text) is published separately under CC BY 4.0:
+[Hugging Face](https://huggingface.co/datasets/rodrigosj/eju-tv-bolivia-news-index) ·
+[Zenodo, DOI 10.5281/zenodo.25613562](https://doi.org/10.5281/zenodo.25613562).
 
 ## Method
 
@@ -214,15 +224,27 @@ results/                    predictions and metric tables from the default confi
   eprint = {2607.21785},
   archivePrefix = {arXiv}
 }
+
+@dataset{vargassainz2026ejuindex,
+  title  = {eju.tv Bolivian News Index, 2008--2026: metadata, derived scores and headline embeddings},
+  author = {Vargas Sainz, Rodrigo},
+  year   = {2026},
+  publisher = {Zenodo},
+  doi    = {10.5281/zenodo.25613562}
+}
 ```
 
 ## License
 
-Code: MIT (see `LICENSE`). Data: see the data card.
+Code: MIT (see `LICENSE`). Data in `data/processed/` and the news index: CC BY 4.0, see the
+data card.
 
 ---
 
 ## Resumen en español
+
+**Resultado principal:** el híbrido con embeddings de prensa (C6) compite con un Prophet bien
+alineado y le gana a una regla ingenua de 7 días en todos los horizontes, pero no supera a Prophet.
 
 Pronóstico probabilístico, a 1-7 días, de bloqueos por conflicto social en las rutas críticas de
 Bolivia, con estacionalidad (Prophet) y señales diarias de titulares de prensa. Es la versión

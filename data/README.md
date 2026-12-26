@@ -23,6 +23,14 @@ row `t` only contains information published before day `t`.
 - **Features:** about 915,000 headlines from a Bolivian news site, 2008 onward. Only daily
   aggregates are distributed here: no headline text, no URLs, no personal data. A daily mean of
   roughly 180 sentence embeddings cannot be turned back into the headlines.
+- **Headline-level index:** published separately, without headline text, under CC BY 4.0
+  ([Hugging Face](https://huggingface.co/datasets/rodrigosj/eju-tv-bolivia-news-index),
+  [Zenodo](https://doi.org/10.5281/zenodo.25613562)). Its links keep the URL slug, which contains
+  the headline.
+
+## License
+
+CC BY 4.0. The license covers this table and the derived variables, not eju.tv's content.
 
 ## Known limitations
 
