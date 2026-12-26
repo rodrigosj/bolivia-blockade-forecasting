@@ -18,8 +18,11 @@ row `t` only contains information published before day `t`.
 
 ## Sources
 
-- **Target:** daily road transitability reports of Bolivia's road administration (ABC), filtered
-  to events labelled as social conflicts on the critical routes above.
+- **Target:** road transitability events of Bolivia's road administration (ABC), as archived by
+  Mauricio Foronda in [mauforonda/transitabilidad-bolivia](https://github.com/mauforonda/transitabilidad-bolivia),
+  filtered to events labelled as social conflicts on the critical routes above. Only the derived
+  daily 0/1 series is distributed here, not the archive's raw records. The ABC does not endorse
+  and is not affiliated with this work.
 - **Features:** about 915,000 headlines from a Bolivian news site, 2008 onward. Only daily
   aggregates are distributed here: no headline text, no URLs, no personal data. A daily mean of
   roughly 180 sentence embeddings cannot be turned back into the headlines.

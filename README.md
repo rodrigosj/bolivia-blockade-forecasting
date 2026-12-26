@@ -36,6 +36,13 @@ text) is published separately under CC BY 4.0:
 [Hugging Face](https://huggingface.co/datasets/rodrigosj/eju-tv-bolivia-news-index) ·
 [Zenodo, DOI 10.5281/zenodo.25613562](https://doi.org/10.5281/zenodo.25613562).
 
+The target comes from Bolivia's road administration (Administradora Boliviana de Carreteras, ABC)
+through Mauricio Foronda's archive
+[mauforonda/transitabilidad-bolivia](https://github.com/mauforonda/transitabilidad-bolivia), which
+polls the ABC's road status system and keeps events after the ABC stops showing them. This
+repository includes only the derived daily 0/1 series; the archive's raw records are not
+republished here. The ABC does not endorse and is not affiliated with this work.
+
 ## Method
 
 | Name | Features | Model |
@@ -234,6 +241,10 @@ results/                    predictions and metric tables from the default confi
 }
 ```
 
+## Acknowledgements
+
+Thanks to Mauricio Foronda for the road-events archive that the target is built from.
+
 ## License
 
 Code: MIT (see `LICENSE`). Data in `data/processed/` and the news index: CC BY 4.0, see the
@@ -248,7 +259,10 @@ alineado y le gana a una regla ingenua de 7 días en todos los horizontes, pero 
 
 Pronóstico probabilístico, a 1-7 días, de bloqueos por conflicto social en las rutas críticas de
 Bolivia, con estacionalidad (Prophet) y señales diarias de titulares de prensa. Es la versión
-ordenada y revalidada del código del preprint arXiv:2607.21785.
+ordenada y revalidada del código del preprint arXiv:2607.21785. El índice de noticias está
+publicado en Zenodo (DOI 10.5281/zenodo.25613562) y Hugging Face. La variable objetivo se construye
+con el archivo de eventos de la ABC de Mauricio Foronda (mauforonda/transitabilidad-bolivia); aquí
+solo va la serie diaria derivada, no los registros crudos.
 
 Se corrigieron tres fugas de información de los scripts originales: (1) la variable de Prophet se
 calculaba dentro de muestra en entrenamiento y como pronóstico en prueba; ahora siempre es un
